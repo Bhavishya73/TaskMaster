@@ -1,5 +1,3 @@
-# TaskMaster
-
 <div align="center">
 
 # ◫ TASKMASTER
